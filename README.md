@@ -1,6 +1,6 @@
 # About me 👋
 
-I am SkyLucky, currently trying my best in computer science at university.
+Currently trying my best in computer science at university.
 
 - 🔭 I’m currently working on some simple Python projects
 - 🌱 I’m currently learning Python and Chinese
